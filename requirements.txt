@@ -1,0 +1,5 @@
+numpy>=1.24
+matplotlib>=3.7
+torch>=2.0          # steps 3-7 (CPU build is enough)
+pytest>=7           # optional: python -m pytest -q
+# gymnasium>=1.0    # optional: run the same scripts on real Gymnasium envs (--env CartPole-v1)

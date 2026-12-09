@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# experiment outputs (logs, models, plots) - regenerate by running the scripts
+runs/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
